@@ -1,0 +1,18 @@
+[package]
+name = "bot"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+common.workspace = true
+anyhow.workspace = true
+axum.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+futures-util.workspace = true
+reqwest.workspace = true
+rusqlite.workspace = true
+rustls.workspace = true
+tokio-tungstenite.workspace = true
+tracing.workspace = true

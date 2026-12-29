@@ -1,0 +1,18 @@
+[package]
+name = "painter"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+common.workspace = true
+anyhow.workspace = true
+axum.workspace = true
+futures-util.workspace = true
+image.workspace = true
+reqwest.workspace = true
+resvg.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+ttf-parser = "0.25"
+unicode-normalization = "0.1"
+url.workspace = true

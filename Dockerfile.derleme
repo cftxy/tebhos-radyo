@@ -1,0 +1,9 @@
+# Yalnızca derleme ortamı; sunucuya bir şey kurmaz.
+# LiveKit'in libwebrtc'si clang 21 veya üstünü ister; Debian'daki eski, bu yüzden LLVM'in resmi deposu.
+FROM rust:1-bookworm
+ADD https://apt.llvm.org/llvm-snapshot.gpg.key /etc/apt/keyrings/llvm.asc
+RUN chmod 644 /etc/apt/keyrings/llvm.asc \
+    && echo "deb [signed-by=/etc/apt/keyrings/llvm.asc] https://apt.llvm.org/bookworm/ llvm-toolchain-bookworm-21 main" > /etc/apt/sources.list.d/llvm.list \
+    && apt-get update && apt-get install -y --no-install-recommends clang-21 \
+    && rm -rf /var/lib/apt/lists/* && rustup component add clippy
+ENV CC=clang-21 CXX=clang++-21

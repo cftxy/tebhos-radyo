@@ -1,0 +1,12 @@
+/target
+.env
+/data
+
+# Yalnızca bu kuruluma ait olanlar
+/.cargo
+/emojis.json
+/guncellemeler
+/test/derle.sh
+/test/dene.sh
+/test/kart-dene.sh
+/test/ses-dene.sh
